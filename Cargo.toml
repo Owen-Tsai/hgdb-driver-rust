@@ -1,0 +1,13 @@
+[workspace]
+members = [
+    "postgres-derive",
+    "postgres-types",
+    "postgres-protocol",
+    "tokio-postgres",
+    "postgres",
+    "hgdb-driver-tests",
+]
+resolver = "2"
+
+[profile.release]
+debug = 2
